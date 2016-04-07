@@ -1,0 +1,1 @@
+Set up a multiproject sbt build with subprojects for protocol, client, and the lambda functions.
