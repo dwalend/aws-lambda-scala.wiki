@@ -13,3 +13,5 @@ Used aws console to install the lambda function.
 
 
 TODO - set up lambda via command line (or sbt)
+
+TODO - if you blog, drop a note at https://aws.amazon.com/blogs/compute/writing-aws-lambda-functions-in-scala/
